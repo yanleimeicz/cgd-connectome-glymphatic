@@ -1,0 +1,5 @@
+model,R2,dR2,dR2_vs_glymph
+cov,0.096,,
+cov+grad,0.133,0.037,
+cov+glymph,0.133,0.037,
+cov+grad+glymph,0.167,,0.034

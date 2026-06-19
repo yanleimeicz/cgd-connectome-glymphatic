@@ -1,0 +1,15 @@
+grad,sign,network,n_sig_nodes
+G1,neg,Vis,164
+G1,neg,DorsAttn,2
+G1,neg,SomMot,1
+G1,neg,Default,1
+G1,pos,SalVentAttn,48
+G1,pos,Cont,47
+G1,pos,Default,47
+G1,pos,SomMot,2
+G1,pos,DorsAttn,1
+G2,neg,SomMot,9
+G2,neg,Vis,2
+G2,neg,Limbic,1
+G2,pos,Cont,1
+G2,pos,Default,1

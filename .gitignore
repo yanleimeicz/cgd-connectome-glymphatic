@@ -1,0 +1,44 @@
+# ===== Privacy guard: never commit raw data or anything patient-identifiable =====
+# This repo was built by WHITELIST copy of safe, group-level files only.
+# These patterns are a second line of defence against accidental future additions.
+# (Group-level .nii.gz statistical maps and .npy templates ARE intentionally included;
+#  raw imaging is blocked by PATH below, not by extension.)
+
+# Raw / per-subject imaging trees and intermediates
+derivatives/
+derivatives_sfl3/
+nifti/
+nifti_sfl3/
+sub-*/
+*hdbet*
+*.dcm
+*.ima
+*.bval
+*.bvec
+
+# Clinical / demographic / identifiable spreadsheets (often contain names)
+*.xlsx
+*.xls
+*.sav
+*.dta
+
+# Individual-level or identifier-bearing tables
+*_data.csv
+*demograph*
+*人口*
+id_map*
+*_name*
+master_analysis*
+
+# Allen Human Brain Atlas donor data (licensed separately) + heavy caches
+abagen-data/
+*pls_cache*
+
+# Logs / scratch / backups / OS
+logs/
+*.log
+recovered/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc

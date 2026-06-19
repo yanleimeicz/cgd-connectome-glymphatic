@@ -1,0 +1,15 @@
+endpoint,feature,beta,p,n,p_fdr
+HY_slope,seg_Vis_Cont,0.169,0.1766,68,0.7551
+HY_slope,seg_Vis_Default,0.151,0.2357,68,0.7551
+HY_slope,G3_range,-0.098,0.4162,68,0.7551
+HY_slope,G3_std,-0.094,0.4315,68,0.7551
+HY_slope,seg_mean,0.043,0.7441,68,0.9877
+HY_slope,ecc_mean,-0.017,0.8981,68,0.9877
+HY_slope,seg_SomMot_Cont,-0.002,0.9877,68,0.9877
+UPDRS3_slope,seg_Vis_Default,0.276,0.0233,78,0.1512
+UPDRS3_slope,seg_Vis_Cont,0.244,0.0432,78,0.1512
+UPDRS3_slope,seg_mean,0.213,0.0862,78,0.2011
+UPDRS3_slope,ecc_mean,0.153,0.2082,78,0.3338
+UPDRS3_slope,seg_SomMot_Cont,0.138,0.2384,78,0.3338
+UPDRS3_slope,G3_range,-0.072,0.5247,78,0.5536
+UPDRS3_slope,G3_std,-0.066,0.5536,78,0.5536

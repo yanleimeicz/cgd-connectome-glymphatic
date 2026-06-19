@@ -1,0 +1,16 @@
+# Core scientific stack used by the analysis pipeline (code/).
+# Versions are indicative; the pipeline was run on Python 3.10/3.11.
+numpy
+scipy
+pandas
+scikit-learn
+statsmodels
+matplotlib
+Pillow
+nibabel
+nilearn
+brainspace          # diffusion-map embedding / gradients
+abagen              # Allen Human Brain Atlas imaging-transcriptomics
+brainsmash          # spatial-autocorrelation-preserving (spin) null
+antspyx             # motion correction / registration (preprocessing)
+python-docx         # table / document generation

@@ -1,0 +1,9 @@
+feature,mean_beta,dir_consistent_pct,both_sig_pct
+seg_mean,-0.195,99.9,33.1
+seg_Vis_Cont,-0.211,99.9,51.9
+seg_SomMot_Cont,-0.207,99.9,48.2
+seg_Vis_Default,-0.203,99.9,45.1
+seg_SomMot_Default,-0.161,99.7,1.4
+G3_std,-0.15,99.4,0.0
+G3_range,-0.171,99.8,4.1
+ecc_mean,-0.091,85.8,0.0

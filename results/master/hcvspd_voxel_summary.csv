@@ -1,0 +1,4 @@
+analysis,grad,n,n_sig_fdr,t_min,t_max,pct_sig
+matched,G1,399,563,-5.55,5.12,3.1
+matched,G2,399,848,-5.34,5.36,4.7
+matched,G3,399,6,-4.98,4.86,0.0

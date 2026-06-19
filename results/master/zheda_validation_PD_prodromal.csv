@@ -1,0 +1,7 @@
+feature,beta,p_twosided,p_onesided_neg,n,replicated,p_fdr_1s
+seg_Vis_Cont,-0.024,0.7924,0.3962,111,0,0.49
+seg_SomMot_Cont,-0.046,0.6176,0.3088,111,0,0.49
+seg_Vis_Default,-0.025,0.788,0.394,111,0,0.49
+seg_mean,-0.032,0.7224,0.3612,111,0,0.49
+G3_std,-0.023,0.8167,0.4083,111,0,0.49
+G3_range,0.019,0.8433,0.5783,111,0,0.5783

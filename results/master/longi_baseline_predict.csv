@@ -1,0 +1,7 @@
+feature,beta,p,n
+bl_seg_mean,-0.154,0.2146,81
+bl_seg_Vis_Cont,-0.069,0.5733,81
+bl_seg_SomMot_Cont,-0.105,0.371,81
+bl_G3_std,0.115,0.321,81
+bl_G3_range,0.077,0.5109,81
+bl_ecc_mean,-0.108,0.3754,81

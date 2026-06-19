@@ -1,0 +1,2 @@
+n_splits,crosshalf_beta_r_median,crosshalf_beta_r_p2_5,crosshalf_beta_r_p97_5,glymph_dir_consistent_pct,glymph_both_sig_pct
+1000,0.151,-0.528,0.828,99.9,70.8
